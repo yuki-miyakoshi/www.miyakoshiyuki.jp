@@ -1,5 +1,5 @@
 ---
-title: Evaluation of the Physical Assistance Effect of Assistive Devices in Power Distribution Work Based on Joint-Angle Changes
+title: Evaluation of Assistive Devices in Electrical Distribution Work
 authors:
   - Yusuke Kurata
   - me

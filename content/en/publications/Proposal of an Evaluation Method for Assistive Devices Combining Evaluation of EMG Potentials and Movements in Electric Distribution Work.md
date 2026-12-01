@@ -1,5 +1,5 @@
 ---
-title: Proposal of an Evaluation Method for Assistive Devices Combining EMG and Motion in Power Distribution Work
+title: Proposal of an Evaluation Method for Assistive Devices Combining Evaluation of EMG Potentials and Movements in Electric Distribution Work
 authors:
   - Yusuke Kurata
   - me

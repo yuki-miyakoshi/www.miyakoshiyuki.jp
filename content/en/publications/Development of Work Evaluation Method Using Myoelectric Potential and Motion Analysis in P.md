@@ -1,5 +1,5 @@
 ---
-title: Development of a Work Evaluation Method Using Both EMG and Motion Analysis in Power Distribution Work
+title: Development of Work Evaluation Method Using Myoelectric Potential and Motion Analysis in Power Electrical Distribution Equipment Industry
 authors:
   - Yusuke Kurata
   - Yuki Urasawa
@@ -8,11 +8,11 @@ authors:
   - Heigoro Endo
   - Tsuneyo Sano
   - Yutaka Horikawa
-date: 2024-09-14T00:00:00Z
-publishDate: 2024-09-14T00:00:00Z
+date: 2024-09-12T00:00:00Z
+publishDate: 2024-09-12T00:00:00Z
 publication_types:
   - paper-conference
-publication: Proceedings of LIFE 2024, GS-2-4 (2024)
-publication_short: Proceedings of LIFE 2024, GS-2-4 (2024)
+publication: Abstracts of LIFE (CD-ROM), Vol. 2024, GS-2-4 (2024-09-12)
+publication_short: Abstracts of LIFE (CD-ROM), Vol. 2024, GS-2-4 (2024-09-12)
 featured: true
 ---

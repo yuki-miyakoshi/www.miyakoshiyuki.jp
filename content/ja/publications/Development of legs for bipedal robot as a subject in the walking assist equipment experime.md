@@ -4,9 +4,9 @@ authors:
   - 野口和輝
   - me
   - 井上淳
-date: 2024-01-25T00:00:00Z
+date: 2023-06-28T00:00:00Z
 doi: " https://doi.org/10.1299/jsmermd.2023.2A1-G18"
-publishDate: 2024-01-25T00:00:00Z
+publishDate: 2023-06-28T00:00:00Z
 publication_types:
   - paper-conference
 publication: 日本機械学会ロボティクス・メカトロニクス講演会講演論文集(CD-ROM)　Vol.2023 Page.ROMBUNNO.2A1-G18
