@@ -1,5 +1,5 @@
 ---
-title: Fatigue Evaluation of Assistive Devices Using the Mahalanobis-Taguchi System
+title: Fatigue level evaluation of assist tools using Mahalanobis-Taguchi System
 authors:
   - Heigoro Endo
   - Yuji Ito

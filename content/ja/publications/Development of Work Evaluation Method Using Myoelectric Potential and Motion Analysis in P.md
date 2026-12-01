@@ -8,12 +8,12 @@ authors:
   - 遠藤丙午郎
   - 佐野常世
   - 堀川豊
-date: 2024-09-14T00:00:00Z
-publishDate: 2024-08-01T00:00:00Z
+date: 2024-09-12T00:00:00Z
+publishDate: 2024-09-12T00:00:00Z
 publication_types:
   - paper-conference
-publication: LIFE2024講演論文集 Page.GS-2-4 (2024)
-publication_short: LIFE2024講演論文集 Page.GS-2-4 (2024)
+publication: LIFE講演概要集(CD-ROM) Vol.2024 GS-2-4 (2024.09.12)
+publication_short: LIFE講演概要集(CD-ROM) Vol.2024 GS-2-4 (2024.09.12)
 tags:
   - Electrical distribution equipment industry
   - EMG
